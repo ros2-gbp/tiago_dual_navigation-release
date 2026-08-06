@@ -1,0 +1,12 @@
+Source: ros-humble-tiago-dual-navigation
+Section: misc
+Priority: optional
+Maintainer: "Jordan Palacios" <jordan.palacios@pal-robotics.com>
+Build-Depends: debhelper (>= 9.0.0), ros-humble-ament-cmake-auto, ros-humble-ros-workspace
+Homepage: https://github.com/pal-robotics/tiago_dual_navigation
+Standards-Version: 3.9.2
+
+Package: ros-humble-tiago-dual-navigation
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-humble-tiago-dual-2dnav, ros-humble-tiago-dual-laser-sensors, ros-humble-tiago-dual-rgbd-sensors, ros-humble-ros-workspace
+Description: TIAGo navigation metapackage
