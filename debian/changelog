@@ -1,0 +1,265 @@
+ros-humble-tiago-dual-rgbd-sensors (4.12.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 07 Jul 2026 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.11.0-1jammy) jammy; urgency=high
+
+  * Point Cloud filter pipeline
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 11 Dec 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.10.0-1jammy) jammy; urgency=high
+
+  * fix astra frames
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 08 Apr 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.9.0-1jammy) jammy; urgency=high
+
+  * Adopt pal configuration
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 03 Apr 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.8.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 04 Feb 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.7.0-1jammy) jammy; urgency=high
+
+  * uniform rgbd launch
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 24 Jan 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.6.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'abr/feat/deps-and-specs' into 'humble-devel'
+    nav deps and specs
+    See merge request robots/tiago_dual_navigation!36
+  * nav deps and specifics
+  * fix dep
+  * Contributors: andreacapodacqua, antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 02 Dec 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.5.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 21 Nov 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.5.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'aca/feat/nav-params' into 'humble-devel'
+    feat nav-params
+    See merge request robots/tiago_dual_navigation!32
+  * added rgbd_sensors pkg
+  * Contributors: andreacapodacqua, antoniobrandi
+  * Merge branch 'aca/feat/nav-params' into 'humble-devel'
+    feat nav-params
+    See merge request robots/tiago_dual_navigation!32
+  * added rgbd_sensors pkg
+  * Contributors: andreacapodacqua, antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 14 Nov 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.4.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 25 Oct 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.3.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 23 Oct 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.2.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 23 Sep 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.2.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 30 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.1.3-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 19 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.1.2-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 15 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (4.1.1-1jammy) jammy; urgency=high
+
+  * Initial ROS2 commit
+  * Contributors: josegarcia
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 09 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.2.0-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 18 Dec 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.9-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Merge branch 'fix/dependencies' into 'erbium-devel'
+    Fix dependencies
+    See merge request robots/tiago_dual_navigation!20
+  * Update package.xml
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 21 Apr 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.8-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 19 Apr 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.7-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 23 Mar 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.6-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Merge branch 'fix/orbbec' into 'erbium-devel'
+    fixed orbbec astra name
+    See merge request robots/tiago_dual_navigation!17
+  * fixed orbbec astra name
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 15 Mar 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.5-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Merge branch 'fix-build' into 'erbium-devel'
+    Fix Build
+    See merge request robots/tiago_dual_navigation!16
+  * Update CMakeLists.txt
+  * Contributors: antoniobrandi
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 08 Mar 2023 17:33:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.4-1jammy) jammy; urgency=high
+
+  * Update Changelog
+  * Update package.xml
+  * Merge branch 'fix/stvl-obstacle-rgbd-layer' into 'erbium-devel'
+    fix
+    See merge request robots/tiago_dual_navigation!14
+  * fix
+  * Merge branch 'feat/stvl-obstacle-rgbd-layer' into 'erbium-devel'
+    Feat/stvl obstacle rgbd layer
+    See merge request robots/tiago_dual_navigation!13
+  * fix package.xml
+  * feature added tiago-dual-rgbd-sensors
+  * Contributors: andreacapodacqua, antoniobrandi, sergiomoyano
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 08 Mar 2023 10:06:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.3-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 06 Mar 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.2-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 30 Jan 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 20 Jun 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.1.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 03 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.16-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 30 Jul 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.15-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 14 May 2020 15:20:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.14-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 14 May 2020 12:01:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.13-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 21 Apr 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.12-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 28 Jan 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.11-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 26 Sep 2019 14:50:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.10-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 26 Sep 2019 12:48:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.9-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 07 Aug 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-rgbd-sensors (1.0.8-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 15 Apr 2019 00:00:00 -0000
+
+
